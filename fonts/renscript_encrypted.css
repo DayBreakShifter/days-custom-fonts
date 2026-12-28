@@ -1,0 +1,8 @@
+@font-face {
+	font-family:"RenScript Encrypted";
+	src:url("RenScript Encrypted/RenScriptEncrypted-Regular.eot?") format("eot"),
+    url("RenScript Encrypted/RenScriptEncrypted-Regular.woff") format("woff"),
+    url("RenScript Encrypted/RenScriptEncrypted-Regular.woff2") format("woff2"),
+    url("RenScript Encrypted/RenScriptEncrypted-Regular.otf") format("opentype"),
+    url("RenScript Encrypted/RenScriptEncrypted-Regular.ttf") format("truetype");
+}
